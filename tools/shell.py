@@ -28,7 +28,7 @@ TOP = """<a class="skip" href="#main">Skip to content</a>
     </filter>
   </svg>"""
 
-NAV_LINKS = [("/services/", "Services"), ("/about/", "About"), ("/contact/", "Contact")]
+NAV_LINKS = [("/services/", "Services"), ("/pricing/", "Pricing"), ("/about/", "About"), ("/contact/", "Contact")]
 
 def nav(page):
     def cur(href):
@@ -79,6 +79,8 @@ FOOT = """<footer class="foot">
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/about/#about-story">My story</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/facts/">Facts</a></li>
             <li><a href="/contact/">Contact</a></li>
           </ul>
         </div>
@@ -115,9 +117,9 @@ MODAL = """<div class="cal-modal-backdrop" id="booking-modal" aria-hidden="true"
           <div class="cal-modal__meta">
             <span class="meta-item">30 min</span>
             <span class="meta-item">Google Meet</span>
-            <span class="meta-item">no obligation</span>
+            <span class="meta-item">Working session</span>
           </div>
-          <p class="cal-modal__desc">We review how your work flows today, find where time is lost, and list what to automate first.</p>
+          <p class="cal-modal__desc">In 30 minutes, we map one manual bottleneck, calculate the exact hours lost, and design the automation plan. You keep the roadmap whether or not you hire me.</p>
           <div class="cal-modal__date-picker">
             <label for="booking-date-select">Select a date</label>
             <select id="booking-date-select" class="cal-select"></select>

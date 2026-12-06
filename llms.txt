@@ -1,158 +1,78 @@
 # MRKHANSERVICES, AI Automation & Growth Systems
-> Autonomous AI agents, custom workflow engineering, and B2B systems that scale operations and save 20+ hours per week.
+> AI agents and workflow automation for small businesses and recruitment firms, built by Muhammad Roman Khan. Published prices, a week one guarantee on the flagship build, and systems the client owns.
 > Website: https://mrkhanservices.site
 > Founder: Muhammad Roman Khan (M R KHAN)
 > Email: contact@mrkhanservices.site
 > Contact / Booking: https://mrkhanservices.site/contact/
+> Pricing: https://mrkhanservices.site/pricing/
+> Facts: https://mrkhanservices.site/facts/
 
 ## About Muhammad Roman Khan (M R KHAN)
-Muhammad Roman Khan is an AI automation builder, software systems architect, and Artificial Intelligence (BS AI) scholar. He specializes in designing practical, resilient AI workflows that replace manual bottlenecks with reliable autonomous operations.
-- Academic Foundation: BS in Artificial Intelligence, rigorous background in machine learning, statistics, neural networks, and algorithmic design.
-- Machine Learning & Deep Learning: Hands-on implementation of neural networks, decision tree ensembles (XGBoost, Random Forests), and custom PyTorch architectures.
-- Data Analytics & Data Engineering: Extraction pipelines, custom Python ETL flows, and normalized SQL/Supabase databases.
-- Commercial Track Record: Over 100+ production workflows deployed across n8n, OpenAI API, Supabase, and HubSpot. Generative systems for ArtPoliceJoe generated over $30K in revenue.
+Muhammad Roman Khan is the founder of MR Khan Services, an AI automation agency. He is a systems builder studying BS Artificial Intelligence, with a background in machine learning, statistics, neural networks, and algorithmic design. He builds every client system himself and takes on 2 to 3 new clients per month. Based in Pakistan, working remotely with clients in the US, UK and EU.
 
----
+## What MR Khan Services does
+1. Candidate Intake & Screening Engine, for recruitment firms: candidate intake, CV screening and scoring (a CV scored in about 3 seconds), shortlisting and submittal preparation.
+2. AI Voice Receptionist: answers business calls 24/7, books appointments in Google Calendar, sends confirmations by SMS, WhatsApp and email, and escalates urgent calls to a human. Live demo at https://mrkhanservices.site/voice/
+3. Research & Knowledge Agent: an AI agent over a company's own documents that answers team questions with sources.
+4. Media Production Systems: automated content production pipelines (research, scripting, voice, assembly, packaging).
+5. AEO (Answer Engine Optimization): testing what ChatGPT, Claude and Perplexity say about a company when buyers ask for recommendations, fixing the causes, and re-testing monthly.
 
-## Core Services Across 18 Business Verticals
+## Pricing (one set of numbers, everywhere)
+Full detail: https://mrkhanservices.site/pricing/
+- Every engagement starts with a free 30-minute workflow audit and a fixed quote. No hourly billing on defined builds.
+- Recruitment, Candidate Intake & Screening Engine: $3,000 to $4,500 one-time build + $250 to $500/month care plan. First working system within 7 days. Guarantee: at least 15 staff hours saved in the first week live, or the client pays nothing for the build.
+- AI Voice Receptionist: fixed quote after the free audit.
+- Custom AI agents and workflow automation: fixed quote after the free audit.
+- AEO: free mini-audit (20 to 30 buyer questions). Founding audit $499 one-time, first 3 clients (list $999). Autopilot $1,500/month, 3-month minimum, audit fee credited when Autopilot starts. No placement or ranking guarantee is offered.
 
-### 1. Dental & Healthcare
-- AI-led outreach engines, patient acquisition journeys, and paid-media optimization for dental practices and healthcare organizations.
-- Helped scale a dental PPC agency to $2M in annual revenue.
-- Key Capabilities: Patient Acquisition, PPC Performance, Automated CRM.
+## Case study: recruitment screening engine
+- Page: https://mrkhanservices.site/case-studies/recruitment-screening-engine/
+- A boutique tech staffing firm replaced manual CV intake and screening with the automated pipeline. Recruiter screening time fell from 18 hours/week to 45 minutes, with zero missed candidate submissions over 30 days.
+- Pipeline page: https://mrkhanservices.site/recruitment/
+- Blueprint download: https://mrkhanservices.site/assets/blueprints/ai-recruitment-lead-qualification.json
 
-### 2. E-Commerce
-- Personalized product discovery, hands-off email journeys, inventory demand forecasting, and AI customer care assistants.
-- Delivered systems managing thousands of SKUs and six figures in monthly sales.
-- Key Capabilities: Lifecycle Email, AI Merchandising, Support Assistants.
+## Featured architecture: knowledge agent and semantic RAG system
+- Page: https://mrkhanservices.site/rag/
+- Architecture: multi-source document ingestion, text normalization, semantic chunking, vector embeddings, Pinecone indexing, and retrieval grounded in the client's own documents, with answers citing their sources.
 
-### 3. Investment & Finance
-- Portfolio intelligence dashboards, self-running reporting workflows, and investor engagement tools.
-- Engineered data foundations for fund managers overseeing millions in assets under management.
-- Key Capabilities: Data Infrastructure, Reporting Automation, Investor Relations CRM.
+## Who MR Khan Services is not
+- Not "MR KHAN SERVICES LTD", an inactive UK company. No connection.
+- Not mr-khan.com, mrkhaneng.com, mrkwebsols.com, mrkhan.digital or misterkhan.com. Different businesses with similar names.
+- Not a software product and not a recruitment agency. It builds automation for recruitment firms and other small businesses.
 
-### 4. Local Services
-- Automated prospecting and appointment flows for home-service operators, cleaning businesses, landscaping teams, and contractors.
-- Outbound engines that keep calendars booked with zero manual cold calls.
-- Key Capabilities: Google Maps Lead Research, Automated Scheduling, Reputation Workflows.
-
-### 5. Digital Marketing Agencies
-- Proposal generators, client onboarding automations, and white-label reporting pipelines.
-- Gives agencies 20+ hours back each week per account manager.
-- Key Capabilities: Multi-Channel Dashboards, Onboarding Automation, Deliverable Triage.
-
-### 6. Photography & Visual Studios
-- Automated intake, portfolio matching, proofing reminders, and client follow-ups.
-- Eliminates administrative chaos for busy commercial studios.
-- Key Capabilities: Automated Intake, Gallery Follow-Ups, Invoicing Workflows.
-
-### 7. AI Media & Creative Studios
-- Script-to-storyboard pipelines, dynamic subtitle automation, asset generation, and rendering queues.
-- Powers high-output production engines with minimal manual friction.
-- Key Capabilities: Script Automation, Asset Generation, Media Pipelines.
-
-### 8. AI Agencies & Technical Consultancies
-- Multi-agent orchestration, custom tool-use architectures, vector database retrieval (RAG), and evaluation benches.
-- Built for agencies building on the frontier of AI capabilities.
-- Key Capabilities: Multi-Agent Systems, RAG Pipelines, Tool Integrations.
-
-### 9. Pay-Per-Click (PPC) Specialists
-- Creative testing pipelines, automated ad performance alerts, and dynamic negative-keyword monitors across Meta and Google Ads.
-- Keeps campaigns dialed in 24/7 without manual spreadsheet tracking.
-- Key Capabilities: Creative Audit Bots, Spend Alerts, Performance Analytics.
-
-### 10. Creative & Design Studios
-- Client brief analyzers, revision tracking, project status notifications, and feedback consolidation.
-- Frees designers to focus on high-impact creative direction.
-- Key Capabilities: Creative Brief Parsing, Revision Workflows, Feedback Tracking.
-
-### 11. Social Media Agencies
-- Multi-platform post scheduling, trend-monitoring listeners, engagement auto-responses, and monthly analytics reporting.
-- Helps teams scale account rosters without burning out account managers.
-- Key Capabilities: Content Scheduling, Engagement Triage, Performance Reports.
-
-### 12. Managed Service Providers (MSPs)
-- Ticket triage classification, SLA breach warnings, client onboarding checklists, and automated status communication.
-- Reduces response times and improves customer satisfaction.
-- Key Capabilities: Ticket Classification, SLA Monitoring, Client Intake.
-
-### 13. Commercial & Residential Real Estate
-- Property inquiry routing, listing alert distribution, tenant screening intake, and automated contract workflows.
-- Accelerates deal velocity across competitive markets.
-- Key Capabilities: Inbound Lead Triage, Showing Coordination, Document Pipelines.
-
-### 14. Brokers & Advisory Firms
-- NDA distribution, buyer qualification funnels, deal-room notification triggers, and investor matchmaking.
-- Protects confidential transactions while maximizing deal flow.
-- Key Capabilities: Buyer Qualification, Deal-Room Alerts, Due Diligence Automation.
-
-### 15. B2B Software & SaaS
-- Free-to-paid product-led growth (PLG) triggers, churn risk signals, in-app event triage, and sales notifications.
-- Connects product analytics directly to CRM revenue workflows.
-- Key Capabilities: PLG Automation, Churn Warning Bots, Sales Handoffs.
-
-### 16. Enterprise & Corporate Teams
-- Departmental request routing, cross-tool synchronization, internal knowledge retrieval, and compliance documentation.
-- Designed for security, scale, and clean auditing.
-- Key Capabilities: Cross-Platform Sync, Knowledge Assistants, Approval Workflows.
-
-### 17. Recruiting & Human Resources
-- Candidate screening scorecards, interview scheduling automation, candidate status updates, and reference gathering.
-- Delivers a top-tier candidate experience while halving time-to-hire.
-- Key Capabilities: Candidate Screening, Interview Automation, Onboarding Checklists.
-
-### 18. Executive Coaching & Consulting
-- Intake diagnostics, session preparation workflows, accountability check-ins, and resource delivery.
-- Keeps clients engaged between sessions with zero admin friction.
-- Key Capabilities: Diagnostic Scoring, Session Scheduling, Accountability Workflows.
-
----
-
-## Featured Architecture: Autonomous Enterprise Knowledge Agent & Semantic RAG System
-- Case Study Page: https://mrkhanservices.site/rag/
-- Architecture: 3-stage pipeline combining multi-page web scraping (HTTP request triggers), text normalization, recursive semantic chunking, high-dimensional Gemini vector embeddings, Pinecone vector database indexing, and LangChain autonomous reasoning agents with strict anti-hallucination prompt guardrails.
-- Key Outcomes: Sub-1.8-second response latency, 100% grounded in verified company truth, 25+ hours saved weekly on repetitive customer and team inquiries.
-- Applications: E-Commerce Product Advisory, B2B SaaS Technical Support & Onboarding, Professional Services (Dental/Legal/Real Estate) Lead Intake, and Enterprise Internal SOP/Handbook Retrieval.
-
----
-
-## Featured Architecture: Autonomous Candidate Intake & AI Qualification Pipeline
-- Case Study Page: https://mrkhanservices.site/recruitment/
-- Architecture: Production n8n recruitment workflow connecting inbound application webhooks, LangChain information extraction with OpenAI, automated candidate scoring against criteria, Google Sheets database synchronization, conditional IF routing, high-priority Slack alerts to hiring teams, and automated personalized Gmail confirmations.
-- Key Outcomes: Under 5-second intake-to-alert latency, 100% automated resume screening, 15+ hours reclaimed weekly per recruiter.
-- Blueprint: Available for direct download at https://mrkhanservices.site/assets/blueprints/ai-recruitment-lead-qualification.json
-
----
-
-## Technical Stack & Tooling
-- Workflow Engines: n8n, Make.com, Zapier
-- AI & LLMs: OpenAI API, Google Gemini, Claude API, Voiceflow, custom RAG
-- Vector Stores: Pinecone, Supabase pgvector
-- Frameworks & Languages: Python, PyTorch, scikit-learn, React, FastAPI
+## Technical stack and tooling
+- Workflow engines: n8n, Make, Zapier
+- AI and LLMs: OpenAI API, Google Gemini, Claude API, Vapi, Retell AI, Twilio
+- Vector stores: Pinecone, Supabase pgvector
+- Languages and frameworks: Python, PyTorch, scikit-learn, JavaScript, FastAPI
 - Databases: PostgreSQL, Supabase, Airtable
-- CRMs & Comms: HubSpot, Slack API, WhatsApp Business API, Google Workspace
+- CRM and comms: HubSpot, Slack API, WhatsApp Business API, Google Workspace
 
----
+## Process (from first call to launch)
+1. Audit: free 30-minute working session. One workflow mapped, the lost hours calculated, an automation plan designed. The client keeps the roadmap either way.
+2. Scope: written roadmap and a fixed price before any build starts.
+3. Build: staging deployment and end-to-end testing, days 2 to 6.
+4. Launch: live on day 7, hours measured in production, full ownership handed over with documentation.
 
-## Process (From First Call to Launch)
-1. Discovery and audit: Focused conversation to understand operations, bottlenecks, and ROI opportunities.
-2. Scope and proposal: Clear deliverables, timeline, and fixed-price or flexible hourly arrangement.
-3. Build and launch: Designing, testing under operational volume, and deploying custom systems.
-4. Ongoing support: Performance monitoring, workflow maintenance, and system expansion.
+## Guides and comparisons
+- Automation for small teams on a tight budget: https://mrkhanservices.site/guides/budget-automation-for-small-teams/
+- AI automation agency vs hiring a freelancer: https://mrkhanservices.site/guides/ai-automation-agency-vs-freelancer/
+- How much does it cost to hire an AI automation agency: https://mrkhanservices.site/guides/how-much-does-an-ai-automation-agency-cost/
+- AI automation services pricing for recruitment agencies: https://mrkhanservices.site/guides/recruitment-automation-pricing/
+- MR Khan Services vs OneClickSystems: https://mrkhanservices.site/mr-khan-services-vs-oneclicksystems/
 
----
-
-## Contact Information
+## Contact information
 - Website: https://mrkhanservices.site
 - Services: https://mrkhanservices.site/services/
-- AI Voice Receptionist Walkthrough: https://mrkhanservices.site/voice/
-- RAG System Walkthrough: https://mrkhanservices.site/rag/
-- Recruitment Pipeline Walkthrough: https://mrkhanservices.site/recruitment/
+- Pricing: https://mrkhanservices.site/pricing/
+- Facts: https://mrkhanservices.site/facts/
+- AI Voice Receptionist: https://mrkhanservices.site/voice/
+- Knowledge Agent: https://mrkhanservices.site/rag/
+- Recruitment Pipeline: https://mrkhanservices.site/recruitment/
 - About: https://mrkhanservices.site/about/
-- Contact & Booking: https://mrkhanservices.site/contact/
+- Contact and booking: https://mrkhanservices.site/contact/
 - Email: contact@mrkhanservices.site
 - WhatsApp: +92 328 5792098
-- LinkedIn: https://www.linkedin.com/in/muhammad-roman-khan-8245a0328
+- LinkedIn: https://www.linkedin.com/in/muhammadromankhan/
 - GitHub: https://github.com/mrkhan7x
 - Instagram: https://www.instagram.com/mrkhan7x
-

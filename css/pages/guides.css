@@ -1,0 +1,53 @@
+/* Guides, facts, comparison and case study pages: article layout on the shared system */
+
+/* hero (same treatment as services) */
+.phero { padding-top: clamp(120px, 16vw, 170px); padding-bottom: clamp(40px, 6vw, 72px); }
+.phero h1 { font-size: clamp(3rem, 6.4vw, 5.6rem); line-height: 1.02; max-width: 18ch; }
+.phero .lead { max-width: 52ch; margin-top: 24px; }
+.phero .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 32px; }
+.phero .telemetry { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); max-width: 640px; }
+
+/* closing block radar (same treatment as home/services) */
+.end .radar { position: absolute; right: clamp(16px, 7vw, 110px); top: 50%; width: min(34vw, 420px); transform: translateY(-50%); pointer-events: none; }
+.radar .sweep { transform-origin: 0 0; animation: sweep 4.8s linear infinite; }
+@keyframes sweep { to { transform: rotate(-360deg); } }
+.radar .blip { transform-box: fill-box; transform-origin: center; animation: blip 4.8s infinite; animation-delay: calc(var(--n) * 1.2s); animation-timing-function: var(--spring); }
+@keyframes blip { 0%, 100% { transform: scale(.5); opacity: .25; } 8% { transform: scale(2.2); opacity: 1; } 40% { transform: scale(1); opacity: .6; } }
+@media (max-width: 760px) { .end .radar { opacity: .35; right: -12%; } }
+@media (prefers-reduced-motion: reduce) { .radar .sweep, .radar .blip { animation: none; } }
+
+.article { max-width: 78ch; }
+.article h2 { font-size: clamp(2rem, 4.4vw, 3.2rem); margin: 54px 0 12px; }
+.article h2:first-child { margin-top: 0; }
+.article p, .article li { color: var(--muted); margin-top: 12px; }
+.article p b, .article li b { color: var(--ink); }
+.article ul { padding-left: 1.15em; }
+.article a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+
+.callout { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-surface); padding: clamp(22px, 3.2vw, 36px); margin-top: 28px; display: grid; gap: 10px; }
+.callout p { margin-top: 0; }
+.callout.ink { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.callout.ink p, .callout.ink li { color: var(--bg); opacity: .85; }
+.callout.ink b { color: var(--bg); }
+.callout .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+
+.fact-table { width: 100%; border-collapse: collapse; margin-top: 20px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-surface); overflow: hidden; }
+.fact-table th, .fact-table td { text-align: left; padding: 16px 18px; vertical-align: top; border-top: 1px solid var(--line); font-size: .98rem; }
+.fact-table thead th { border-top: none; font-family: var(--sans); font-weight: 800; background: var(--bg); }
+.fact-table td { color: var(--muted); }
+.fact-table td b, .fact-table th b { color: var(--ink); }
+.fact-table th:first-child, .fact-table td:first-child { width: 24%; color: var(--ink); font-weight: 700; }
+@media (max-width: 760px) { .fact-table th, .fact-table td { padding: 12px 12px; font-size: .9rem; } }
+
+.metric-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
+.metric { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-surface); padding: 22px; display: grid; gap: 6px; }
+.metric .v { font-family: var(--display); font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1; letter-spacing: -.02em; }
+.metric .k { font-family: var(--mono); font-size: .78rem; color: var(--muted); }
+.metric.ink { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.metric.ink .k { color: var(--bg); opacity: .7; }
+@media (max-width: 960px) { .metric-row { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .metric-row { grid-template-columns: 1fr; } }
+
+.rel-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.rel-links a { font-weight: 800; text-decoration: none; border: 1.5px solid var(--line); border-radius: var(--r-pill); padding: 10px 20px; transition: border-color .3s, transform var(--t) var(--spring); }
+.rel-links a:hover { border-color: var(--ink); transform: translateY(-2px); }
