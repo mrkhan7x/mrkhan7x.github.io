@@ -25,6 +25,101 @@
   <link rel="stylesheet" href="/css/site.css" />
   <!--/SHELL:HEAD-->
   <link rel="stylesheet" href="/css/pages/home.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://mrkhanservices.site/#org",
+        "name": "MR Khan Services",
+        "url": "https://mrkhanservices.site/",
+        "email": "contact@mrkhanservices.site",
+        "founder": { "@id": "https://mrkhanservices.site/#roman" },
+        "sameAs": [
+          "https://www.linkedin.com/in/muhammadromankhan/",
+          "https://github.com/mrkhan7x",
+          "https://www.instagram.com/mrkhan7x"
+        ],
+        "description": "AI automation agency run by Muhammad Roman Khan. Builds AI agents and workflow automation for small businesses and recruitment firms: candidate intake and screening engines, AI voice receptionists, research and knowledge agents, and media production systems."
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mrkhanservices.site/#roman",
+        "name": "Muhammad Roman Khan",
+        "jobTitle": "Founder, MR Khan Services",
+        "url": "https://mrkhanservices.site/about/",
+        "worksFor": { "@id": "https://mrkhanservices.site/#org" },
+        "sameAs": [
+          "https://www.linkedin.com/in/muhammadromankhan/",
+          "https://github.com/mrkhan7x",
+          "https://www.instagram.com/mrkhan7x"
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://mrkhanservices.site/#recruitment-engine",
+        "name": "Candidate Intake & Screening Engine for Recruitment Firms",
+        "provider": { "@id": "https://mrkhanservices.site/#org" },
+        "url": "https://mrkhanservices.site/recruitment/",
+        "description": "AI candidate intake, CV screening and scoring, shortlisting and submittal preparation for boutique recruitment firms. First working system within 7 days. Guarantee: at least 15 staff hours saved in the first week, or the client pays nothing for the build.",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "USD",
+            "minPrice": 3000,
+            "maxPrice": 4500
+          }
+        }
+      },
+      {
+        "@type": "Service",
+        "name": "AI Voice Receptionist",
+        "provider": { "@id": "https://mrkhanservices.site/#org" },
+        "url": "https://mrkhanservices.site/voice/",
+        "description": "AI voice agent that answers business calls 24/7, books appointments in Google Calendar, sends confirmations and escalates urgent calls. Priced as a fixed quote after a free workflow audit."
+      },
+      {
+        "@type": "Service",
+        "name": "Research & Knowledge Agent",
+        "provider": { "@id": "https://mrkhanservices.site/#org" },
+        "url": "https://mrkhanservices.site/rag/",
+        "description": "AI agent over a company's own documents and data that answers team questions with sources. Priced as a fixed quote after a free workflow audit."
+      },
+      {
+        "@type": "Service",
+        "name": "Media Production Systems",
+        "provider": { "@id": "https://mrkhanservices.site/#org" },
+        "url": "https://mrkhanservices.site/youtube/",
+        "description": "Automated content and media production pipelines for businesses. Priced as a fixed quote after a free workflow audit."
+      },
+      {
+        "@type": "Service",
+        "@id": "https://mrkhanservices.site/#aeo",
+        "name": "AEO: Answer Engine Optimization",
+        "provider": { "@id": "https://mrkhanservices.site/#org" },
+        "url": "https://mrkhanservices.site/pricing/",
+        "description": "Testing and fixing what ChatGPT, Claude and Perplexity say about a company when buyers ask for recommendations. Free mini-audit of 20 to 30 buyer questions, a one-time full audit, then monthly re-testing and fixes on Autopilot.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "AEO Audit (founding price, first 3 clients)",
+            "price": 499,
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "AEO Autopilot (monthly, 3 month minimum, audit fee credited)",
+            "price": 1500,
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <script src="https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js"></script>
   <script>
     window.VAPI_CONFIG = {
@@ -59,6 +154,7 @@
       </a>
       <ul>
         <li><a href="/services/">Services</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
         <li><a href="/about/">About</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>
@@ -71,8 +167,9 @@
     </nav>
     <div class="menu" id="mobile-dropdown-menu" aria-hidden="true">
       <a href="/services/" style="--i:0">Services</a>
-      <a href="/about/" style="--i:1">About</a>
-      <a href="/contact/" style="--i:2">Contact</a>
+      <a href="/pricing/" style="--i:1">Pricing</a>
+      <a href="/about/" style="--i:2">About</a>
+      <a href="/contact/" style="--i:3">Contact</a>
       <a href="/contact/" class="btn orange" data-action="open-booking">Book an audit</a>
     </div>
   </header>
@@ -287,7 +384,7 @@
                 <path d="M310 82 H364 M310 96 H364 M310 110 H344" stroke="#0A0A0A" stroke-width="1.8" stroke-linecap="round" />
               </svg>
             </div>
-            <div class="txt"><span class="tag">zero-hallucination <b>/</b> source grounded</span><h3>Autonomous Research &amp; Knowledge Agent</h3><p>Queries your unstructured documentation and executes verified decisions with exact citations.</p><span class="go">See how it works &rarr;</span></div>
+            <div class="txt"><span class="tag">source grounded <b>/</b> cited answers</span><h3>Autonomous Research &amp; Knowledge Agent</h3><p>Queries your unstructured documentation and executes verified decisions with exact citations.</p><span class="go">See how it works &rarr;</span></div>
           </a>
 
           <a class="card tilt cell c3 ink rv" href="/recruitment/" style="--rd:2">
@@ -353,6 +450,7 @@
             <span class="mono" style="font-size:11px;color:var(--muted);">Boutique Tech Staffing Firm</span>
           </div>
           <p class="lead" style="font-size:1.15rem;line-height:1.55;color:var(--ink);">For a boutique recruiting firm, I replaced manual CV intake and screening with an automated qualification pipeline—cutting recruiter screening time from <strong>18 hours/week down to 45 minutes</strong>, with zero missed candidate submissions over 30 days.</p>
+          <p style="margin-top:14px"><a href="/case-studies/recruitment-screening-engine/" style="font-weight:800;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px">Read the full case study &rarr;</a></p>
         </div>
         <div class="after rv">
           <p><strong>The Week-One Guarantee:</strong> Baseline workload is measured and agreed during our 30-minute audit. If the deployed system does not eliminate at least 15 staff hours in the first 7 days of live production, you pay $0. I take on 2 to 3 new clients each month so every build gets full attention.</p>
@@ -419,6 +517,8 @@
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/about/#about-story">My story</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/facts/">Facts</a></li>
             <li><a href="/contact/">Contact</a></li>
           </ul>
         </div>

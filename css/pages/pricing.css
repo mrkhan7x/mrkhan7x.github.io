@@ -1,0 +1,59 @@
+/* Pricing page: offer stacks, price blocks, guarantee band */
+
+/* hero (same treatment as services) */
+.phero { padding-top: clamp(120px, 16vw, 170px); padding-bottom: clamp(40px, 6vw, 72px); }
+.phero h1 { font-size: clamp(3.4rem, 7.2vw, 6.8rem); line-height: 1.02; max-width: 15ch; }
+.phero .lead { max-width: 48ch; margin-top: 24px; }
+.phero .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 32px; }
+.phero .telemetry { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); max-width: 640px; }
+
+/* closing block radar (same treatment as home/services) */
+.end .radar { position: absolute; right: clamp(16px, 7vw, 110px); top: 50%; width: min(34vw, 420px); transform: translateY(-50%); pointer-events: none; }
+.radar .sweep { transform-origin: 0 0; animation: sweep 4.8s linear infinite; }
+@keyframes sweep { to { transform: rotate(-360deg); } }
+.radar .blip { transform-box: fill-box; transform-origin: center; animation: blip 4.8s infinite; animation-delay: calc(var(--n) * 1.2s); animation-timing-function: var(--spring); }
+@keyframes blip { 0%, 100% { transform: scale(.5); opacity: .25; } 8% { transform: scale(2.2); opacity: 1; } 40% { transform: scale(1); opacity: .6; } }
+@media (max-width: 760px) { .end .radar { opacity: .35; right: -12%; } }
+@media (prefers-reduced-motion: reduce) { .radar .sweep, .radar .blip { animation: none; } }
+
+.offer-sec { padding-block: clamp(40px, 6vw, 72px); border-top: 1px solid var(--line); }
+.offer-sec:first-of-type { border-top: none; }
+
+.offer-card { display: grid; gap: 22px; }
+.offer-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 18px; border-top: 1px solid var(--line); padding-top: 20px; }
+.offer-price .amount { font-family: var(--display); font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1; letter-spacing: -.02em; }
+.offer-price .per { font-family: var(--mono); font-size: .82rem; color: var(--muted); }
+.card.ink .offer-price { border-top-color: rgba(245, 244, 242, .25); }
+.card.ink .offer-price .per { color: var(--bg); opacity: .75; }
+
+.stack-list { list-style: none; padding: 0; display: grid; gap: 10px; }
+.stack-list li { position: relative; padding-left: 30px; color: var(--muted); }
+.stack-list li::before { content: ""; position: absolute; left: 2px; top: .52em; width: 14px; height: 8px; border-left: 3px solid var(--accent); border-bottom: 3px solid var(--accent); transform: rotate(-45deg); }
+.card.ink .stack-list li { color: var(--bg); opacity: .88; }
+.stack-list li b { color: var(--ink); font-weight: 800; }
+.card.ink .stack-list li b { color: var(--bg); }
+
+.guarantee-band { margin-top: 4px; background: var(--accent-soft); border: 1px solid var(--accent); border-radius: var(--r-input); padding: 18px 20px; }
+.guarantee-band p { color: var(--ink); }
+.guarantee-band b { font-weight: 800; }
+.card.ink .guarantee-band { background: rgba(255, 107, 0, .16); }
+
+.fit { display: grid; gap: 6px; font-size: .98rem; }
+.fit p { color: var(--muted); }
+.fit b { color: var(--ink); }
+.card.ink .fit p { color: var(--bg); opacity: .8; }
+.card.ink .fit b { color: var(--bg); }
+
+.offer-links { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.offer-links a.more { font-weight: 800; text-decoration: none; border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+.card.ink a.more { color: var(--bg); }
+
+.includes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 760px) { .includes-grid { grid-template-columns: 1fr; } }
+.includes-grid .card { padding: clamp(22px, 3.2vw, 38px); display: grid; gap: 8px; }
+.includes-grid p { color: var(--muted); }
+
+.notfor-list { list-style: none; padding: 0; display: grid; gap: 14px; }
+.notfor-list li { padding-left: 30px; position: relative; color: var(--muted); }
+.notfor-list li::before { content: ""; position: absolute; left: 4px; top: .35em; width: 12px; height: 12px; border: 2px solid var(--muted); border-radius: 50%; opacity: .6; }
+.notfor-list li b { color: var(--ink); }
